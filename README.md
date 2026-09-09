@@ -55,9 +55,10 @@
   <img src="https://img.shields.io/badge/Azure_DevOps-0080FF?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
 </p>
 
+
 ### 📈 GitHub Stats
 
-[![Antonio's GitHub Stats](https://github-readme-stats.vercel.app/api?username=acandaldev&show_icons=true&theme=transparent&hide_border=true&title_color=2563eb&icon_color=2563eb)](https://github.com/acandaldev)
+![GitHub Streak](https://streak-stats.demolab.com/?user=acandaldev&theme=transparent&hide_border=true&title_color=2563eb&icon_color=2563eb)
 
 
 ---
