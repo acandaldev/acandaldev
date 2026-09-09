@@ -56,11 +56,6 @@
 </p>
 
 
-### 📈 GitHub Stats
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=acandaldev&theme=transparent&hide_border=true&title_color=2563eb&icon_color=2563eb)
-
-
 ---
 <p align="center">
   <i>"Designing robust, scalable, and clean architectures for the modern cloud."</i>
