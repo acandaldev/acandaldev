@@ -57,9 +57,8 @@
 
 ### 📈 GitHub Stats
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=acandaldev&show_icons=true&theme=transparent&hide_border=true&title_color=2563eb&icon_color=2563eb" alt="Antonio's GitHub Stats" />
-</p>
+[![Antonio's GitHub Stats](https://github-readme-stats.vercel.app/api?username=acandaldev&show_icons=true&theme=transparent&hide_border=true&title_color=2563eb&icon_color=2563eb)](https://github.com/acandaldev)
+
 
 ---
 <p align="center">
