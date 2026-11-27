@@ -1,8 +1,8 @@
-# Antonio Candal
+# acandaldev
 
-**Juegos, web y herramientas.** Especificación, agentes y revisión con traza en git.
+**Juegos, web y herramientas.** 
 
-20+ años construyendo software: backend .NET y Azure, y ahora también producto web y juegos.
+20+ años construyendo software: .NET , Azure, y ahora también producto web y juegos.
 
 ## Proyectos
 
